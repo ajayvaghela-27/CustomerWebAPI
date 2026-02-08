@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" Version="2.23.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CustomerWebAPI.Entity\CustomerWebAPI.Entity.csproj" />
+    <ProjectReference Include="..\CustomerWebAPI.Interface\CustomerWebAPI.Interface.csproj" />
+    <ProjectReference Include="..\CustomerWebAPI.Setting\CustomerWebAPI.Setting.csproj" />
+  </ItemGroup>
+
+</Project>
